@@ -8,18 +8,18 @@ const ExampleErroSet = error{
 };
 
 pub fn main() void {
-    // const one_plus_one: i32 = 1 + 1;
-    // print("1 + 1 = {}\n", .{one_plus_one});
-    //
-    // const seven_div_three: f32 = 7.0 + 3.0;
-    // print("7.0 + 3.0 = {}\n", .{seven_div_three});
-    //
-    // print("{}\n{}\n{}\n", .{
-    //     true and false, 
-    //     true or false, 
-    //     !true
-    // });
-    //
+    const one_plus_one: i32 = 1 + 1;
+    print("1 + 1 = {}\n", .{one_plus_one});
+
+    const seven_div_three: f32 = 7.0 + 3.0;
+    print("7.0 + 3.0 = {}\n", .{seven_div_three});
+
+    print("{}\n{}\n{}\n", .{
+        true and false, 
+        true or false, 
+        !true
+    });
+
     var optional_value: ?[]const u8 = null;
     assert(optional_value == null);
     
