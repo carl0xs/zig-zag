@@ -29,4 +29,17 @@ pub fn main() void {
     assert(optional_value != null);
 
     print("typeof optional_value 2: {}\nvalue:{?s}\n", .{ @TypeOf(optional_value), optional_value});
+
+    var num_or_error: ExampleErroSet!i32 = ExampleErroSet.ExampleErroVariant;
+    
+    print("\nerror union 1\ntype: {}\nvalue: {!}\n", .{
+        @TypeOf(num_or_error), 
+        num_or_error,
+    });
+
+    num_or_error = 1234;
+    print("\nerror union 2\ntype: {}\nvalue: {!}\n", .{
+        @TypeOf(num_or_error), 
+        num_or_error,
+    });
 }
